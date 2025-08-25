@@ -1,0 +1,100 @@
+body {
+   background: linear-gradient(to right, rgb(255, 21, 196), rgb(70, 70, 243) );
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  animation: gradientShift 10s ease infinite;
+}
+ 
+     .letter-container {
+            font-family: 'Courier New', Courier, monospace, sans-serif;
+            padding: 40px 32px;
+			  max-width: 600px;
+			    margin: 40px auto;
+				position: relative;
+
+
+            color: rgb(0, 0, 0);
+  box-shadow: 0 8px 32px rgba(60, 72, 88, 0.15);
+  border-radius: 18px;
+    border: 1px solid #bd1899;
+
+            background: linear-gradient(270deg, #ff6ec4, #7873f5, #0b89a8, #0cebf3, #a234c4);
+            background-size: 800% 800%;
+            animation: gradientShift 10s ease infinite;
+        }
+
+ 
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.letter-header {
+  border-bottom: 2px solid #e0e7ff;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.letter-header h1 {
+  font-size: 2.2rem;
+  color: #4f46e5;
+  margin: 0 0 8px 0;
+  font-family: "Merriweather", serif;
+  letter-spacing: 1px;
+}
+
+.date {
+  font-size: 1rem;
+  color: #64748b;
+  font-style: italic;
+}
+
+.letter-body {
+  font-size: 1.15rem;
+  color: #334155;
+  line-height: 1.7;
+  margin-bottom: 32px;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+.letter-footer {
+  border-top: 2px solid #e0e7ff;
+  padding-top: 16px;
+  text-align: right;
+}
+
+.letter-footer p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #475569;
+}
+
+.signature {
+  font-family: "Dancing Script", cursive, "Segoe UI";
+  font-size: 1.5rem;
+  color: #4f46e5;
+  margin-top: 8px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

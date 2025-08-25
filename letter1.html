@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Letter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="letter-container">
+        <div class="letter-header">
+            <h1>Sewa mein, <br>
+                Didi Ji<br>
+                Himadri Rana </h1>
+            <p class="date" id="letter-date"></p>
+        </div>
+
+    <script>
+        // Format date as DD MMMM YYYY in Hindi
+        const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+        const today = new Date();
+        const day = today.getDate();
+        const month = months[today.getMonth()];
+        const year = today.getFullYear();
+        document.getElementById('letter-date').textContent = `${day} ${month} ${year}`;
+    </script>
+        <div class="letter-body">
+            <p>
+                Sab gharwalo ko mera namaste 
+                asha karata hun ki aap sab svasth owr khushahal honge. aaj main aapko yah patr likh rahaa hun taaki
+                apani bhaavanaen aur haal-chaal saajhaa kar sakun.
+            </p>
+            <p>
+                jivan men kai utaar-chadhaav aate hain, lekin sachhe dost hameshaa saath rahate hain. CHUTKI
+                dosti mere lie anmol hai aur main hamesha CHUTKI saath hun.
+
+            </p>
+            <p>
+                jab bhi samay milta hai, Mere dimaag mein sirf do hi shaks ghumte rehte hain ek to agr aapne puri chat
+                padhi hogi to aapko samjh aa jayegi aur dusra CHUTKI.
+            </p>
+
+            <p>Maine kabhi bhi CHUTKI ko galt nazar se dekhne ki sochi bhi nhi aur na hi kabhi sochunga maine use hamesha sirf apni behan hi maana hai aur ek aisi dost
+                jise main apne dil ka pura haal suna saku bina kisi jhijak ke iske alawa mere dil mein use lekar kuch
+                bhi nhi hai.
+
+            </p>
+            <p> Aap khud hi sochiye agr main use kabhi galt nazar se dekhta to kya main usse raakhi bandhwata isiliye
+                maine khud hi use rakhi bandhane ke liye invite kiya tha,
+            </p>
+
+            <P>Main maanta hu ki aapne jo padha hoga wo baatein sirf ek couple mein hi achhi lagti hain, main us baat se
+                aapse tahe dil se maafi chata hu 😔😔 kripya mujhe maaf kar de,</P>
+
+            <p>Main aage se aisi galti nhi karunga agr aap chahe to main baat karna bhi band kar dunga par hamein maaf
+                kar dijiye please, 🙏🙏</p>
+        </div>
+        <div class="letter-footer">
+            <p>CHUTKI ka bhai,</p>
+            <p class="signature">Sukhvinder Singh</p>
+        </div>
+    </div>
+ 
+
+</body>
+
+</html>

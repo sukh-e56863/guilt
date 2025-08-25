@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Letter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="letter-container">
+        <div class="letter-header">
+            <h1>Sewa mein, <br>
+                Didi Ji<br>
+                Himadri Rana </h1>
+            <p class="date" id="letter-date"></p>
+        </div>
+
+    <script>
+        // Format date as DD MMMM YYYY in Hindi
+        const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+        const today = new Date();
+        const day = today.getDate();
+        const month = months[today.getMonth()];
+        const year = today.getFullYear();
+        document.getElementById('letter-date').textContent = `${day} ${month} ${year}`;
+    </script>
+        <div class="letter-body">
+          <p>
+           Agr aapne letter 1 padh liya hai to aapko pata hoga ki maine CHUTKI ko apni behan aur ek achhi dost maana hai aur maine kabhi bhi use galt nazar se nhi dekha hai.
+          </p>
+          <p>
+            Aur ye letter maine isliye banaya hai ki agr aapne puri chatting padhi hui hai to aapko pata hoga ki wo dusra shaks kaun hai uska naam kya hai... , aur aapko ye bhi pata hoga ki main CHUTKI se kitna khul ke baat karta hu mtlb ek dost ki tarah aur uske saamne kuch bhi bakk deta hu yahi kaaran hoga ki aapne isko kuch galt samjh liya par main sach keh raha hu ki maine use aaj tak glt nazar se nhi dekha sirf behan hi  maana hai,
+          </p>
+
+          <p>
+            Aur main agr kisi ko zubaan de du to kabhi peeche nhi hatata aur main use sirf behan hi maanta hu bss aur kuch nhi bss  agr aap kahein to main kabhi bhi CHUTKI se baat nhi karunga aapka jo bhi faisla ho bata dena mujhe aapke faisle ka intezaar rahega isi ke saath main apne shabdo ko viraam dena chahta hu, Sab gharwaalo ko mera namaste.
+          </p>
+        </div>
+        <div class="letter-footer">
+            <p>CHUTKI ka bhai,</p>
+            <p class="signature">Sukhvinder Singh</p>
+        </div>
+    </div>
+ 
+
+</body>
+
+</html>

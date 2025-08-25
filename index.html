@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmation</title>
+</head>
+<style>
+    body {
+        background: linear-gradient(to right, rgb(255, 21, 196), rgb(70, 70, 243));
+        font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        animation: gradientShift 10s ease infinite;
+    }
+
+    @keyframes gradientShift {
+        0% {
+            background-position: 0% 50%;
+        }
+
+        50% {
+            background-position: 100% 50%;
+        }
+
+        100% {
+            background-position: 0% 50%;
+        }
+    }
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        gap: 20px;
+    }
+    .button-row {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+        max-width: 400px;
+        justify-content: flex-start;
+    }
+    .note-right {
+        font-size: 1.1rem;
+        color: #fff;
+        font-weight: bold;
+        text-shadow: 0 0 8px #00ffff;
+        margin-left: auto;
+    }
+
+    .glow-button {
+        background-color: #111;
+        color: #00ffff;
+        padding: 15px 30px;
+        font-size: 18px;
+        font-weight: bold;
+        text-align: center;
+        display: block;
+        margin: 20px auto 0 auto;
+        align-items: center;
+        justify-content: center;
+
+        border: 3px solid #00ffff;
+        border-radius: 10px;
+        cursor: pointer;
+        text-decoration: none;
+        box-shadow: 0 0 5px #00ffff, 0 0 15px #00ffff;
+        transition: 0.3s ease;
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .glow-button:hover {
+        box-shadow: 0 0 10px #00ffff, 0 0 25px #00ffff, 0 0 50px #00ffff;
+        background-color: #00ffff;
+        color: #111;
+        transform: scale(1.2);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glow-button:active {
+        box-shadow: 0 0 5px #00ffff, 0 0 15px #00ffff;
+        background-color: #00ffff;
+        color: #111;
+    }
+</style>
+
+<body>
+    <div class="main-container">
+        <div class="button-row">
+            <button class="glow-button" onclick="window.location.href='letter1.html'">Letter 1</button>
+            <span class="note-right">Agr aapne puri chatting na padhi ho to yaha click karein</span>
+        </div>
+        <div class="button-row">
+            <button class="glow-button" id="letter2-btn">Letter 2</button>
+            <span class="note-right">Agr aapne puri chatting padh li ho to yaha click karein</span>
+        </div>
+    </div>
+    <script>
+        document.getElementById('letter2-btn').onclick = function() {
+            var pwd = prompt('Letter 2 dekhne ke liye iska jawab dijiye:, Q. Prinsika ka maine kya naam rakha hua hai');
+            var validPasswords = ['priyaanshi, ', 'PRIYANSHI', 'Priyaanshi', 'CHUTKI', 'Chutki' , 'chutki']; // Add more passwords as needed
+            if (pwd !== null && validPasswords.includes(pwd)) {
+                window.location.href = 'letter2.html';
+            } else if (pwd !== null) {
+                alert('Galat password!');
+            }
+        };
+    </script>
+</body>
+
+</html>
